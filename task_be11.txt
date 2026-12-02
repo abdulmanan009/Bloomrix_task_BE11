@@ -1,0 +1,50 @@
+Software Engineering / PHP & Laravel
+BE11 - Introduction to Laravel and Project Setup
+Description
+Study the following topics:
+• Introduction to Laravel.
+• Why use a PHP framework?
+• Laravel features and advantages.
+• Laravel request lifecycle.
+• Laravel installation.
+• Creating a Laravel project.
+• Laravel directory structure:
+o app
+o bootstrap
+o config
+o database
+o public
+o resources
+o routes
+o storage
+o tests
+• Important application files.
+• .env configuration.
+• config directory.
+• Application key.
+• Artisan commands.
+• Running the Laravel development server.
+• Laravel service providers introduction.
+• Laravel configuration caching.
+• Debugging and logging basics.
+
+Instructions
+Understand Laravel as a PHP framework and learn its architecture, directory structure, configuration, and command-line tools.
+
+Create a basic Laravel application for a company portal.
+Assignment Requirements:
+1. Install Laravel 13.
+2. Configure the application environment.
+3. Configure a MySQL database.
+4. Run the application successfully.
+5. Explore the Laravel directory structure.
+6. Create a basic company portal homepage.
+7. Create separate pages for:
+o About Us
+o Services
+o Contact Us
+8. Display application information dynamically.
+9. Create a custom Artisan command that displays a welcome message.
+10. Configure application name and other relevant settings.
+11. Add appropriate logs for a sample operation.
+12. Push the application to GitHub.
